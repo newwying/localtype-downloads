@@ -1,11 +1,15 @@
 {
   "version": "0.6.2",
-  "notes": "- 修复 Antigravity 指定模型时优化失败：选了非 Medium 档的模型（如 High、Low）会被 agy 拒绝。推理强度现在由所选模型决定，不再单独设置。\n- Antigravity 模型下线提醒：所用模型已不在 agy 可用列表时，AI 连接页提示并可一键改为指定模型，悬浮窗模型名旁显示警告图标。\n- 修复 Antigravity 偶尔“第一次失败、重试成功”。\n- 替换前的核对更宽容但仍安全：输入框为空、只差换行或首尾空白时可以替换；内容明显不同仍会拒绝。\n- 先问再优化：没勾选的多选项不再写进结果；单选题选好后自动跳题；多轮时跳过保留已答轮次。优化历史记录问答过程，并新增统计栏与“含澄清”筛选。\n- 设置页各标签页分别保存；关闭有未保存修改的设置窗口时会询问。浮窗换屏后找不回时自动移回主屏；切换模板不再卡顿。",
-  "pub_date": "2026-12-10T04:58:07Z",
+  "notes": "- 修复 Antigravity 指定模型时优化失败：选了非 Medium 档的模型（如 High、Low）会被 agy 拒绝。推理强度现在由所选模型决定，不再单独设置。\n- Antigravity 模型下线提醒：所用模型已不在 agy 可用列表时，AI 连接页提示并可一键改为指定模型，悬浮窗模型名旁显示警告图标。\n- 修复 Antigravity 偶尔“第一次失败、重试成功”。\n- 替换前的核对更宽容但仍安全：输入框为空、只差换行或首尾空白时可以替换；内容明显不同仍会拒绝。\n- 先问再优化：没勾选的多选项不再写进结果；单选题选好后自动跳题；多轮时跳过保留已答轮次。优化历史记录问答过程，并新增统计栏与“含澄清”筛选。\n- 设置页各标签页分别保存；关闭有未保存修改的设置窗口时会询问。浮窗换屏后找不回时自动移回主屏；切换模板不再卡顿。\n- Mac：修复点“替换”偶尔把前文和优化结果一起替换成旧剪贴板内容的问题；修复在 Chrome 等网页输入框里替换选中文字时，结果偶尔插在原文后面却提示成功的问题。替换后会核对结果并恢复你的剪贴板。\n- Mac：点 Dock 图标会显示悬浮窗。",
+  "pub_date": "2026-12-10T16:44:12Z",
   "platforms": {
     "windows-x86_64": {
       "url": "https://github.com/newwying/localtype-downloads/releases/download/v0.6.2/Localtype-0.6.2-Windows-x64-Setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3dGWG0vTEdNU2tIanF0QzhuQ2d6eFpZTGlxM1lMRjJnNlZuMUphczJHRG4wZXBBK3ludDFQYm1EWXpDSnJUd1RxU2dmd3VDLy9lb2F0ajJxYXhoYkNTYWZ5WTZ6dlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc4MzcxCWZpbGU6TG9jYWx0eXBlLTAuNi4yLVdpbmRvd3MteDY0LVNldHVwLmV4ZQpva0RZN2FBazgrSGFqb2hkb3RSRlpCYVAwRTMzTFlJRjF4aTdhdEhDaXh2ampocG9iY09rc01ydFRuN0l3bVN4MmF3WThOSEc1YkZadis3SXNhOTNDZz09Cg=="
+    },
+    "darwin-aarch64": {
+      "url": "https://github.com/newwying/localtype-downloads/releases/download/v0.6.2/Localtype-0.6.2-macOS-AppleSilicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3dGWG0vTEdNU2pMeGpJQk5xYzlpL3FHOEkycjZXL2MxV0x6L1pObXZXZi9FempFRk1aWVAyaHNpd2NUbnRiUUZjTS92SGFSN1FnWlUraUdrL3EzWGtML2VtV0lCZWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIxMDUyCWZpbGU6TG9jYWx0eXBlLTAuNi4yLW1hY09TLUFwcGxlU2lsaWNvbi5hcHAudGFyLmd6CjdMTEhZUU1kaVVxZ0xNaCtmbUlMaEZKSWdMdVI1aFpRMmhNbkNjNE5iNHNDSXFkc3owOVViY1Vsb1hsdjk2aU5kRVc2NERWUDBQUnFtV252N29oNEF3PT0K"
     }
   }
 }
