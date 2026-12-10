@@ -1,15 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "- 启发增强可以“先问再优化”：在悬浮窗模板旁的“＋”菜单开启后，遇到需要你拍板的点，会先在悬浮窗里问 1–3 个选择题（可选“其他”自己写），答完再生成提示词；草稿已说清时直接生成。可按推荐提交或跳过，轮数和题数在模板页调整。默认关闭，每轮问答多一次 AI 调用。\n- 更新 7 个内置模板及计划、目标模式规则。\n- 财务与基本面研究、知识解惑、学术润色、中英互译模板默认隐藏，可在设置中重新启用；正在用、近 30 天用过或改过的保持原样。\n- 改过的内置模板保留你的内容并显示“有新版本”，可点“恢复内置”采用新版。",
-  "pub_date": "2026-11-20T15:10:07Z",
+  "version": "0.6.2",
+  "notes": "- 修复 Antigravity 指定模型时优化失败：选了非 Medium 档的模型（如 High、Low）会被 agy 拒绝。推理强度现在由所选模型决定，不再单独设置。\n- Antigravity 模型下线提醒：所用模型已不在 agy 可用列表时，AI 连接页提示并可一键改为指定模型，悬浮窗模型名旁显示警告图标。\n- 修复 Antigravity 偶尔“第一次失败、重试成功”。\n- 替换前的核对更宽容但仍安全：输入框为空、只差换行或首尾空白时可以替换；内容明显不同仍会拒绝。\n- 先问再优化：没勾选的多选项不再写进结果；单选题选好后自动跳题；多轮时跳过保留已答轮次。优化历史记录问答过程，并新增统计栏与“含澄清”筛选。\n- 设置页各标签页分别保存；关闭有未保存修改的设置窗口时会询问。浮窗换屏后找不回时自动移回主屏；切换模板不再卡顿。",
+  "pub_date": "2026-12-10T04:58:07Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/newwying/localtype-downloads/releases/download/v0.6.0/Localtype-0.6.0-Windows-x64-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3dGWG0vTEdNU2swek5pWDhxSzM5Tm5Tc3QrQzZLR2txcjB0ZTAzM2F6OWRnV3J3WVRQYnFrQVRQb0hLcUhyRjZ2emFXYmR1K2NQaTZWMHY0TDd5Q2tXYXNIQStISmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTg0MTkwCWZpbGU6TG9jYWx0eXBlLTAuNi4wLVdpbmRvd3MteDY0LVNldHVwLmV4ZQovZzcvSnhHZkMwVE9MUDlsaVJOd0Q3WVd3aXAxT2hzWVJMbWxvRlo2bmRqNCtrc3Q5dHRtZU9xQ2JJVXRLcStibHJkYk5BMFFYQVdlL2pJaEVyRkhEUT09Cg=="
-    },
-    "darwin-aarch64": {
-      "url": "https://github.com/newwying/localtype-downloads/releases/download/v0.6.0/Localtype-0.6.0-macOS-AppleSilicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3dGWG0vTEdNU201UkpWeTUyV2JmZmtHQXh5Z05QZS9tNmtzZmVVMk9NaVQ3TmdTazFjWTNZT1EvWlIyQWdtYmFsQ21BTlU5b2xWL0IvbExNcytHRExBTnh2Si9OSUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTg3Mzg5CWZpbGU6TG9jYWx0eXBlLTAuNi4wLW1hY09TLUFwcGxlU2lsaWNvbi5hcHAudGFyLmd6CitLU0Z0VlFLRC9IckZsOE9qWUx5WEt2bVpYQzhNdVJheDBGaXlYdDkwamg3d085ZDJscHRsSWQvMkYwVkljZG84YnRQeC95aGVWZTNGNWhYL2FheUN3PT0K"
+      "url": "https://github.com/newwying/localtype-downloads/releases/download/v0.6.2/Localtype-0.6.2-Windows-x64-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3dGWG0vTEdNU2tIanF0QzhuQ2d6eFpZTGlxM1lMRjJnNlZuMUphczJHRG4wZXBBK3ludDFQYm1EWXpDSnJUd1RxU2dmd3VDLy9lb2F0ajJxYXhoYkNTYWZ5WTZ6dlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc4MzcxCWZpbGU6TG9jYWx0eXBlLTAuNi4yLVdpbmRvd3MteDY0LVNldHVwLmV4ZQpva0RZN2FBazgrSGFqb2hkb3RSRlpCYVAwRTMzTFlJRjF4aTdhdEhDaXh2ampocG9iY09rc01ydFRuN0l3bVN4MmF3WThOSEc1YkZadis3SXNhOTNDZz09Cg=="
     }
   }
 }
